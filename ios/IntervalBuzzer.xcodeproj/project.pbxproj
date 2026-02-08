@@ -1,0 +1,80 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+/* Begin PBXBuildFile section */
+		/* iOS App */
+		00A1A0001D4C3E6500F4E1E7 /* IntervalBuzzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00A1A0001D4C3E6500F4E1E7 /* IntervalBuzzer.swift */; };
+		00A1A0011D4C3E6500F4E1E7 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00A1A0011D4C3E6500F4E1E7 /* ContentView.swift */; };
+		00A1A0021D4C3E6500F4E1E7 /* TimerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00A1A0021D4C3E6500F4E1E7 /* TimerModel.swift */; };
+		00A1A0031D4C3E6500F4E1E7 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 00A1A0031D4C3E6500F4E1E7 /* Assets.xcassets */; };
+
+		/* Watch App */
+		00B2B0001D4C3E6600F4E1E8 /* IntervalBuzzerWatch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00B2B0001D4C3E6600F4E1E8 /* IntervalBuzzerWatch.swift */; };
+		00B2B0011D4C3E6600F4E1E8 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00B2B0011D4C3E6600F4E1E8 /* ContentView.swift */; };
+		00B2B0021D4C3E6600F4E1E8 /* WatchTimerModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00B2B0021D4C3E6600F4E1E8 /* WatchTimerModel.swift */; };
+
+		/* Shared */
+		00C3C0001D4C3E6700F4E1E9 /* WatchConnectivityManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00C3C0001D4C3E6700F4E1E9 /* WatchConnectivityManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		/* iOS App */
+		00A1A0001D4C3E6500F4E1E7 /* IntervalBuzzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = IntervalBuzzer.swift; path = ios/IntervalBuzzer/IntervalBuzzer.swift; sourceTree = SOURCE_ROOT; };
+		00A1A0011D4C3E6500F4E1E7 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ContentView.swift; path = ios/IntervalBuzzer/ContentView.swift; sourceTree = SOURCE_ROOT; };
+		00A1A0021D4C3E6500F4E1E7 /* TimerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = TimerModel.swift; path = ios/IntervalBuzzer/TimerModel.swift; sourceTree = SOURCE_ROOT; };
+		00A1A0031D4C3E6500F4E1E7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Assets.xcassets; path = ios/IntervalBuzzer/Assets.xcassets; sourceTree = SOURCE_ROOT; };
+		00A1A0041D4C3E6500F4E1E7 /* IntervalBuzzer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = IntervalBuzzer.app; path = Build/Products/Debug-iphoneos/IntervalBuzzer.app; sourceTree = SOURCE_ROOT; };
+
+		/* Watch App */
+		00B2B0001D4C3E6600F4E1E8 /* IntervalBuzzerWatch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = IntervalBuzzerWatch.swift; path = ios/IntervalBuzzerWatch/IntervalBuzzerWatch.swift; sourceTree = SOURCE_ROOT; };
+		00B2B0011D4C3E6600F4E1E8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = ContentView.swift; path = ios/IntervalBuzzerWatch/ContentView.swift; sourceTree = SOURCE_ROOT; };
+		00B2B0021D4C3E6600F4E1E8 /* WatchTimerModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = WatchTimerModel.swift; path = ios/IntervalBuzzerWatch/WatchTimerModel.swift; sourceTree = SOURCE_ROOT; };
+		00B2B0031D4C3E6600F4E1E8 /* IntervalBuzzerWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; name = IntervalBuzzerWatch.app; path = Build/Products/Debug-watchos/IntervalBuzzerWatch.app; sourceTree = SOURCE_ROOT; };
+
+		/* Shared */
+		00C3C0001D4C3E6700F4E1E9 /* WatchConnectivityManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = WatchConnectivityManager.swift; path = ios/SharedKit/WatchConnectivityManager.swift; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXProject section */
+		00D1D0001D4C3E6400F4E1EA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				ORGANIZATIONNAME = "Interval Buzzer";
+				TargetAttributes = {
+					00A1A0041D4C3E6500F4E1E7 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+					00B2B0031D4C3E6600F4E1E8 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = 00D1D0031D4C3E6400F4E1EA /* Build configuration list for PBXProject "IntervalBuzzer" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+			);
+			mainGroup = 00D1D0001D4C3E6400F4E1EA;
+			productRefGroup = 00D1D0051D4C3E6400F4E1EA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				00A1A0041D4C3E6500F4E1E7 /* IntervalBuzzer */,
+				00B2B0031D4C3E6600F4E1E8 /* IntervalBuzzerWatch */,
+			);
+		};
+/* End PBXProject section */
+
+	};
+	rootObject = 00D1D0001D4C3E6400F4E1EA /* Project object */;
+}
+
